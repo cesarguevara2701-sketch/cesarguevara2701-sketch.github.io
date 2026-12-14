@@ -3,147 +3,399 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>César Guevara · Eliu Ads — Publicidad digital, Meta Ads e IA</title>
-<meta name="description" content="Portafolio de César Guevara (Eliu Ads): anuncios con IA, campañas de Meta Ads y ecommerce. Lima, Perú.">
+<title>César Guevara · Eliu Ads — Meta Ads y contenido con IA</title>
+<meta name="description" content="Portafolio de César Guevara (Eliu Ads): campañas de Meta Ads que llevan clientes a WhatsApp, reels y videos cinematográficos con IA. Lima, Perú.">
+<meta property="og:title" content="César Guevara · Eliu Ads">
+<meta property="og:description" content="Meta Ads + contenido con IA. 6,128 conversaciones generadas con mis propias campañas.">
+<meta property="og:image" content="img/foto.jpg">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=DM+Serif+Display:ital@1&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--n:#0B0B0B;--n2:#141414;--v:#10B981;--b:#fff;--g:#A3A3A3;--l:#262626}
+:root{--n:#0B0B0B;--n2:#121212;--n3:#181818;--v:#10B981;--v2:#34D399;--v3:#6EE7B7;--b:#fff;--g:#A3A3A3;--l:#242424}
 html,body{overflow-x:hidden;width:100%}
 html{scroll-behavior:smooth}
-img{max-width:100%}
-body{background:var(--n);color:var(--b);font-family:'Montserrat',sans-serif;line-height:1.6}
+img{max-width:100%;display:block}
+body{background:var(--n);color:var(--b);font-family:'Montserrat',sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
-nav{position:sticky;top:0;z-index:10;background:rgba(11,11,11,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--l)}
-nav .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
-.logo{font-weight:900;font-size:24px;letter-spacing:-.5px}.logo span{color:var(--v)}
-nav ul{display:flex;gap:28px;list-style:none;font-size:14px;font-weight:600;color:var(--g)}
-nav ul a:hover{color:var(--v)}
-.btn{display:inline-block;background:var(--v);color:var(--n);font-weight:800;padding:14px 26px;border-radius:999px;font-size:15px}
-.btn.o{background:transparent;color:var(--b);border:1.5px solid var(--l)}
-header{padding:110px 0 90px;position:relative;overflow:hidden}
-header::before{content:'';position:absolute;right:-200px;top:-150px;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(16,185,129,.22),transparent 65%)}
-.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:60px;align-items:center;position:relative}
-.kicker{color:var(--v);font-weight:700;letter-spacing:4px;font-size:13px;text-transform:uppercase}
-h1{font-size:clamp(40px,6vw,74px);font-weight:900;line-height:1.02;letter-spacing:-2px;margin:18px 0 22px}
-.serif{font-family:'DM Serif Display',serif;font-style:italic;font-weight:400;color:var(--v);letter-spacing:0}
-.lead{font-size:19px;color:#D4D4D4;max-width:560px}
-.hero img{width:100%;max-width:380px;aspect-ratio:1;border-radius:50%;object-fit:cover;border:7px solid var(--v);box-shadow:0 0 90px rgba(16,185,129,.35);justify-self:center}
-.acc{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
-section{padding:90px 0;border-top:1px solid var(--l)}
-h2{font-size:clamp(30px,4vw,46px);font-weight:900;letter-spacing:-1px;line-height:1.1;margin:12px 0 34px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.card{background:var(--n2);border:1px solid var(--l);border-radius:22px;padding:28px}
-.num{font-size:42px;font-weight:900;color:var(--v);letter-spacing:-1px;line-height:1}
-.lbl{color:var(--g);font-size:14px;margin-top:8px;font-weight:600}
-.proj{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;margin-bottom:70px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px;position:relative}
+svg.i{width:24px;height:24px;flex:none}
 
-.pimg{border-radius:22px;overflow:hidden;border:1px solid var(--l);aspect-ratio:4/5;background:var(--n2)}
-.pimg img{width:100%;height:100%;object-fit:cover;object-position:top}
-.ptag{display:inline-block;font-size:12px;font-weight:800;letter-spacing:2px;color:var(--n);background:var(--v);padding:6px 12px;border-radius:999px}
-.proj h3{font-size:34px;font-weight:900;margin:14px 0 12px}
-.proj p{color:#D4D4D4}
-.mini{display:flex;flex-wrap:wrap;gap:22px 30px;margin-top:22px}
+/* fondo */
+.bg{position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 50% 0%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 0%,#000 30%,transparent 75%)}
+.orb{position:absolute;z-index:-1;border-radius:50%;filter:blur(90px);opacity:.28;pointer-events:none;animation:flota 14s ease-in-out infinite}
+@keyframes flota{50%{transform:translate(40px,-30px) scale(1.1)}}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(11,11,11,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+.logo{font-weight:900;font-size:22px;letter-spacing:-.5px}.logo span{color:var(--v)}
+nav ul{display:flex;gap:30px;list-style:none;font-size:14px;font-weight:600;color:var(--g)}
+nav ul a{transition:color .2s}nav ul a:hover{color:#fff}
+.nav-wa{font-size:13px;font-weight:800;background:rgba(16,185,129,.12);color:var(--v2);border:1px solid rgba(16,185,129,.35);padding:9px 16px;border-radius:999px;display:flex;gap:8px;align-items:center;transition:background .2s}
+.nav-wa:hover{background:rgba(16,185,129,.22)}
+.nav-wa svg{width:16px;height:16px}
+
+/* botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--v);color:#04130d;font-weight:800;padding:16px 28px;border-radius:999px;font-size:15px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(16,185,129,.35)}
+.btn svg{width:20px;height:20px}
+.btn.o{background:transparent;color:#fff;border:1.5px solid #333}
+.btn.o:hover{border-color:var(--v);box-shadow:none}
+
+/* hero */
+header{padding:96px 0 70px;position:relative}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--v3);background:rgba(16,185,129,.08);border:1px solid rgba(16,185,129,.25);padding:7px 14px;border-radius:999px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--v);box-shadow:0 0 0 0 rgba(16,185,129,.7);animation:pulso 2s infinite}
+@keyframes pulso{70%{box-shadow:0 0 0 10px rgba(16,185,129,0)}100%{box-shadow:0 0 0 0 rgba(16,185,129,0)}}
+h1{font-size:clamp(42px,6.2vw,80px);font-weight:900;line-height:1;letter-spacing:-2.5px;margin:22px 0 24px}
+.serif{font-family:'DM Serif Display',serif;font-style:italic;font-weight:400;letter-spacing:-.5px;background:linear-gradient(90deg,var(--v),var(--v3),var(--v));background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:brillo 5s linear infinite;padding-right:.08em}
+@keyframes brillo{to{background-position:200% center}}
+.lead{font-size:19px;color:#CFCFCF;max-width:560px}
+.lead b{color:#fff}
+.acc{display:flex;gap:14px;margin-top:34px;flex-wrap:wrap}
+.foto-box{position:relative;justify-self:center;width:min(400px,100%);aspect-ratio:1}
+.anillo{position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from 0deg,var(--v),transparent 30%,transparent 60%,var(--v3),var(--v));animation:gira 8s linear infinite;-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px))}
+@keyframes gira{to{transform:rotate(360deg)}}
+.foto-box img{width:100%;height:100%;border-radius:50%;object-fit:cover;position:relative}
+.flot{position:absolute;background:rgba(18,18,18,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:12px 16px;display:flex;gap:12px;align-items:center;box-shadow:0 20px 40px rgba(0,0,0,.45);animation:sube 6s ease-in-out infinite}
+.flot b{display:block;font-size:20px;font-weight:900;line-height:1.1}
+.flot small{font-size:12px;color:var(--g);font-weight:600}
+.flot .ic{width:38px;height:38px;border-radius:11px;background:rgba(16,185,129,.15);color:var(--v2);display:grid;place-items:center}
+.flot .ic svg{width:20px;height:20px}
+.f1{left:-46px;bottom:52px}.f2{right:-30px;top:30px;animation-delay:-3s}
+@keyframes sube{50%{transform:translateY(-10px)}}
+
+/* marquesina */
+.marq{border-top:1px solid var(--l);border-bottom:1px solid var(--l);background:rgba(255,255,255,.015);overflow:hidden;padding:20px 0;mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.marq-in{display:flex;gap:56px;width:max-content;animation:corre 32s linear infinite}
+.marq span{font-weight:800;font-size:18px;color:#6b6b6b;white-space:nowrap;display:flex;align-items:center;gap:56px}
+.marq span::after{content:'✦';color:var(--v);font-size:14px}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* secciones */
+section{padding:110px 0}
+.kicker{color:var(--v);font-weight:800;letter-spacing:4px;font-size:12px;text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.kicker::before{content:'';width:28px;height:2px;background:var(--v)}
+h2{font-size:clamp(32px,4.4vw,54px);font-weight:900;letter-spacing:-1.5px;line-height:1.05;margin:16px 0 14px}
+.sub{color:var(--g);font-size:17px;max-width:620px;margin-bottom:46px}
+
+/* tarjetas */
+.card{background:linear-gradient(180deg,var(--n3),var(--n2));border:1px solid var(--l);border-radius:24px;padding:30px;position:relative;overflow:hidden;transition:border-color .3s,transform .3s}
+.card:hover{border-color:rgba(16,185,129,.45);transform:translateY(-3px)}
+.card::before{content:'';position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx,50%) var(--my,0%),rgba(16,185,129,.12),transparent 45%);opacity:0;transition:opacity .3s;pointer-events:none}
+.card:hover::before{opacity:1}
+
+/* bento de numeros */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(170px,auto);gap:18px}
+.b-big{grid-column:span 2;grid-row:span 2;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(circle at 80% 0%,rgba(16,185,129,.22),transparent 55%),linear-gradient(180deg,#141a17,var(--n2))}
+.b-wide{grid-column:span 2}
+.ic-n{width:44px;height:44px;border-radius:13px;background:rgba(16,185,129,.12);color:var(--v2);display:grid;place-items:center;margin-bottom:18px}
+.ic-n svg{width:22px;height:22px}
+.num{font-size:44px;font-weight:900;letter-spacing:-1.5px;line-height:1;font-variant-numeric:tabular-nums}
+.b-big .num{font-size:clamp(64px,9vw,112px);letter-spacing:-4px;background:linear-gradient(180deg,#fff 30%,var(--v3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lbl{color:var(--g);font-size:14px;margin-top:10px;font-weight:600}
+.burbujas{display:flex;flex-direction:column;gap:10px;margin:8px 0 26px;max-width:330px}
+.bur{background:#1f2c26;color:#E6F4EE;font-size:14px;padding:10px 14px;border-radius:16px 16px 16px 4px;width:max-content;max-width:100%;opacity:0;transform:translateY(10px);transition:all .5s}
+.bur.yo{align-self:flex-end;background:var(--v);color:#04130d;border-radius:16px 16px 4px 16px;font-weight:600}
+.vis .bur{opacity:1;transform:none}
+.vis .bur:nth-child(2){transition-delay:.35s}.vis .bur:nth-child(3){transition-delay:.7s}
+.comp{margin-top:6px}
+.fila{display:grid;grid-template-columns:120px 1fr 64px;gap:12px;align-items:center;margin-top:14px;font-size:14px;font-weight:600;color:var(--g)}
+.barra{height:12px;border-radius:99px;background:#222;overflow:hidden}
+.barra i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--v),var(--v3));transition:width 1.4s cubic-bezier(.2,.8,.2,1)}
+.barra.gris i{background:#555}
+.fila b{color:#fff;text-align:right}
+
+/* sobre mi */
+.historia{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.paso .n{font-size:13px;font-weight:800;letter-spacing:3px;color:var(--v)}
+.paso h3{font-size:24px;margin:8px 0 10px}
+.paso p{color:#C8C8C8;font-size:15px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+.arq{display:flex;justify-content:space-between;font-weight:800;margin-top:18px}
+.arq span:last-child{color:var(--v2)}
+.card h4{font-size:19px;margin-bottom:6px}
+.card p.s{color:#BDBDBD;font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{border:1px solid #2f2f2f;background:#161616;color:#E5E5E5;padding:8px 14px;border-radius:999px;font-size:13.5px;font-weight:700;transition:all .2s}
+.chips span:hover{border-color:var(--v);color:var(--v3)}
+.chips.v span{border-color:rgba(16,185,129,.4);color:var(--v3);background:rgba(16,185,129,.07)}
+
+/* proyectos */
+.proj{display:grid;grid-template-columns:1.1fr 1fr;gap:64px;align-items:center;padding:70px 0;border-top:1px solid var(--l)}
+.proj:first-of-type{border-top:0;padding-top:20px}
+.pnum{font-size:96px;font-weight:900;line-height:.8;color:transparent;-webkit-text-stroke:1.5px #333;letter-spacing:-4px}
+.ptag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:2.5px;color:var(--v3);border:1px solid rgba(16,185,129,.4);padding:6px 12px;border-radius:999px;margin-top:18px}
+.proj h3{font-size:clamp(30px,3.6vw,44px);font-weight:900;letter-spacing:-1px;margin:12px 0 12px}
+.proj p{color:#CFCFCF}
+.mini{display:flex;flex-wrap:wrap;gap:16px;margin-top:26px}
+.mini .card{padding:20px 22px;flex:1;min-width:170px}
 .mini .num{font-size:32px}
-.chips span{display:inline-block;border:1.5px solid var(--v);color:#6EE7B7;padding:8px 16px;border-radius:999px;font-size:14px;font-weight:700;margin:0 8px 10px 0}
-.chips.f span{background:var(--v);color:var(--n)}
-.g2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card h4{font-size:20px;margin-bottom:8px}
-.card p{color:#C4C4C4;font-size:15px}
-footer{padding:90px 0 60px;text-align:center;border-top:1px solid var(--l)}
-footer p{color:var(--g)}
-.redes{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.red{display:flex;align-items:center;gap:10px;padding:12px 22px 12px 14px;border:1px solid var(--l);border-radius:999px;background:var(--n2);font-weight:700;font-size:15px;transition:border-color .2s}
-.btn.wa{display:inline-flex;align-items:center;gap:10px}.btn.wa svg{width:22px;height:22px}
-.red:hover{border-color:var(--v)}
-.red svg{width:24px;height:24px;color:var(--v);flex:none}
-.phone{display:block;max-width:300px;width:100%;justify-self:center;background:#1a1a1a;border:1px solid #333;border-radius:40px;padding:10px;box-shadow:0 30px 70px rgba(0,0,0,.5)}
-.phone img{width:100%;display:block;border-radius:30px}
-.lis{list-style:none;margin-top:16px}.lis li{color:#D4D4D4;padding-left:24px;position:relative;margin-bottom:6px}.lis li::before{content:"";position:absolute;left:0;top:10px;width:10px;height:10px;border-radius:3px;background:var(--v)}.lis b{color:#fff}
-@media(max-width:820px){header{padding:60px 0}header::before{right:-60%;width:120%;height:500px}.hero img{max-width:240px}.acc .btn{flex:1 1 auto;text-align:center}.card{padding:22px}.num{font-size:34px}.proj h3{font-size:28px}.hero,.proj,.g2,.g3{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats .num{font-size:28px}nav ul{display:none}.proj:nth-child(even) .pimg{order:0}}
+.lis{list-style:none;margin-top:18px}
+.lis li{color:#D4D4D4;padding:10px 0 10px 34px;position:relative;border-bottom:1px solid #1f1f1f}
+.lis li::before{content:'';position:absolute;left:0;top:14px;width:20px;height:20px;border-radius:6px;background:rgba(16,185,129,.15) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2334D399' stroke-width='3'%3E%3Cpath d='M5 12l5 5 9-10'/%3E%3C/svg%3E") center/12px no-repeat}
+.lis b{color:#fff}
+/* panel estilo Ads Manager */
+.panel{background:#f4f5f7;color:#1c1e21;border-radius:22px;padding:22px;box-shadow:0 40px 80px rgba(0,0,0,.5);transform:perspective(1200px) rotateY(-8deg) rotateX(3deg);transition:transform .5s}
+.panel:hover{transform:none}
+.panel-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;color:#606770;margin-bottom:14px}
+.panel-top i{font-style:normal;background:#e7f3ff;color:#1877f2;padding:4px 10px;border-radius:6px}
+.met{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.met div{background:#fff;border:1px solid #e4e6eb;border-radius:14px;padding:16px}
+.met small{display:block;font-size:12px;color:#606770;font-weight:600}
+.met b{font-size:26px;font-weight:900;letter-spacing:-.5px;color:#1c1e21}
+.met .hl{border-color:var(--v);background:#ecfdf5}
+.met .hl b{color:#047857}
+.panel-pie{margin-top:12px;font-size:12px;color:#8a8d91;text-align:center}
+.phone{display:block;max-width:300px;width:100%;justify-self:center;background:linear-gradient(160deg,#2a2a2a,#111);border:1px solid #3a3a3a;border-radius:44px;padding:11px;box-shadow:0 40px 80px rgba(0,0,0,.55),inset 0 0 0 1px rgba(255,255,255,.04);position:relative;transition:transform .4s}
+.phone:hover{transform:translateY(-6px) rotate(-1deg)}
+.phone img{width:100%;border-radius:33px}
+.phone-wrap{position:relative;justify-self:center}
+.phone-wrap::before{content:'';position:absolute;inset:10% -10%;background:radial-gradient(circle,rgba(16,185,129,.3),transparent 65%);filter:blur(30px);z-index:-1}
+
+/* servicios */
+.serv{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.serv .card{padding:28px 24px}
+.serv h4{font-size:18px;margin:4px 0 8px}
+
+/* contacto */
+.cta{background:radial-gradient(circle at 20% 0%,rgba(16,185,129,.35),transparent 50%),radial-gradient(circle at 100% 100%,rgba(16,185,129,.18),transparent 45%),#101512;border:1px solid rgba(16,185,129,.3);border-radius:32px;padding:70px 40px;text-align:center}
+.cta h2{margin:16px auto 14px;max-width:760px}
+.cta .kicker{justify-content:center}
+.redes{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.red{display:flex;align-items:center;gap:10px;padding:12px 20px 12px 14px;border:1px solid #2e2e2e;border-radius:999px;background:rgba(0,0,0,.35);font-weight:700;font-size:15px;transition:all .2s}
+.red:hover{border-color:var(--v);background:rgba(16,185,129,.1);transform:translateY(-2px)}
+.red svg{width:22px;height:22px;color:var(--v2);flex:none}
+footer{padding:50px 0 40px;text-align:center;color:#666;font-size:13px}
+footer .logo{font-size:20px;color:#fff}
+.lema{letter-spacing:4px;font-size:12px;color:var(--v);font-weight:800;margin-top:6px}
+
+/* boton flotante */
+.wa-f{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:var(--v);color:#04130d;display:grid;place-items:center;box-shadow:0 12px 30px rgba(16,185,129,.45);transition:transform .2s}
+.wa-f:hover{transform:scale(1.08)}
+.wa-f svg{width:28px;height:28px}
+
+/* aparecer al bajar */
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.js .rv.vis{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.1s}.js .rv.d2{transition-delay:.2s}.js .rv.d3{transition-delay:.3s}
+
+@media(max-width:960px){.serv{grid-template-columns:1fr 1fr}.bento{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){
+ header{padding:56px 0 50px}
+ .hero,.proj,.duo,.historia{grid-template-columns:minmax(0,1fr)}
+ .hero{gap:46px}
+ .foto-box{width:min(300px,78%)}
+ .f1{left:-24px;bottom:16px}.f2{right:-24px;top:6px}
+ .flot{padding:9px 12px}.flot b{font-size:16px}.flot .ic{width:30px;height:30px}
+ nav ul{display:none}
+ .acc .btn{flex:1 1 100%}
+ section{padding:80px 0}
+ .bento{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .b-big,.b-wide{grid-column:span 2}
+ .b-big{grid-row:auto}
+ .num{font-size:32px}
+ .card{padding:22px}
+ .proj{gap:40px;padding:56px 0}
+ .pnum{font-size:70px}
+ .panel{transform:none}
+ .fila{grid-template-columns:92px 1fr 56px;font-size:13px}
+ .cta{padding:50px 22px}
+}
+@media(max-width:520px){.serv{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.barra i{width:var(--w)!important}}
 </style>
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-<nav><div class="wrap"><a class="logo" href="#">ELIU <span>ADS</span></a><ul><li><a href="#sobre">Sobre mí</a></li><li><a href="#proyectos">Proyectos</a></li><li><a href="#servicios">Servicios</a></li><li><a href="#contacto">Contacto</a></li></ul></div></nav>
+<div class="bg"></div>
+
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4.2A8.6 8.6 0 1 1 8 19.3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 7.6c.3-.5.8-.5 1-.1l.8 1.7c.1.3 0 .6-.2.8l-.5.5c.5 1 1.4 1.9 2.4 2.4l.5-.5c.2-.2.5-.3.8-.2l1.7.8c.4.2.4.7-.1 1-1 .9-2.4 1-3.6.3-1.6-.9-2.9-2.2-3.8-3.8-.7-1.2-.6-2.6.3-3.6z" fill="currentColor"/></symbol>
+  <symbol id="ig" viewBox="0 0 24 24"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.6" cy="6.4" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="li" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="4" fill="currentColor"/><g fill="#0B0B0B"><rect x="6" y="10" width="2.6" height="8"/><circle cx="7.3" cy="6.9" r="1.6"/><path d="M10.7 10h2.5v1.1c.4-.7 1.4-1.3 2.7-1.3 2.4 0 2.9 1.5 2.9 3.5V18h-2.6v-4.1c0-1-.1-2.1-1.4-2.1-1.4 0-1.6 1-1.6 2V18h-2.5z"/></g></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></symbol>
+  <symbol id="coin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.4 3.2-5.5 6.5-5.5s5.9 2.1 6.5 5.5"/><circle cx="17" cy="9" r="2.6"/><path d="M17 14.3c2.4.2 4 1.9 4.5 4.7"/></symbol>
+  <symbol id="target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z"/><path d="M19 3v4M17 5h4"/></symbol>
+  <symbol id="film" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M3 9h18M3 15h18M8 4v5M16 4v5M8 15v5M16 15v5"/></symbol>
+  <symbol id="web" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="M2.5 9h19"/><circle cx="6" cy="6.5" r=".6" fill="currentColor"/><circle cx="8.5" cy="6.5" r=".6" fill="currentColor"/></symbol>
+  <symbol id="megaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 10v4h4l7 5V5L7 10z"/><path d="M18 8.5a5 5 0 0 1 0 7"/></symbol>
+</svg>
+
+<nav><div class="wrap"><a class="logo" href="#">ELIU <span>ADS</span></a><ul><li><a href="#resultados">Resultados</a></li><li><a href="#sobre">Sobre mí</a></li><li><a href="#proyectos">Proyectos</a></li><li><a href="#servicios">Servicios</a></li></ul><a class="nav-wa" href="https://wa.me/51962904444" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a></div></nav>
 
 <header><div class="wrap hero">
-  <div>
-    <div class="kicker">César Guevara · Lima, Perú</div>
+  <div class="orb" style="width:480px;height:480px;background:#10B981;right:-120px;top:-120px"></div>
+  <div class="rv">
+    <span class="pill"><span class="dot"></span>César Guevara · Lima, Perú</span>
     <h1>Anuncios con IA que <span class="serif">llevan clientes</span> a tu WhatsApp.</h1>
-    <p class="lead">Soy estudiante de Publicidad en ISIL y emprendedor. Todo lo que hago con Meta Ads lo pruebo primero con mi propia tienda.</p>
-    <div class="acc"><a class="btn wa" href="https://wa.me/51962904444" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3.5 20.5l1.3-4.2A8.6 8.6 0 1 1 8 19.3z" stroke-linejoin="round"/><path d="M9 7.6c.3-.5.8-.5 1-.1l.8 1.7c.1.3 0 .6-.2.8l-.5.5c.5 1 1.4 1.9 2.4 2.4l.5-.5c.2-.2.5-.3.8-.2l1.7.8c.4.2.4.7-.1 1-1 .9-2.4 1-3.6.3-1.6-.9-2.9-2.2-3.8-3.8-.7-1.2-.6-2.6.3-3.6z" fill="currentColor" stroke="none"/></svg>Escríbeme por WhatsApp</a><a class="btn o" href="#proyectos">Ver proyectos</a></div>
+    <p class="lead">Hago campañas de <b>Meta Ads</b> y contenido con <b>inteligencia artificial</b>. Todo lo que ofrezco lo probé primero con mi propia tienda y con mi propia plata.</p>
+    <div class="acc"><a class="btn" href="https://wa.me/51962904444" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Escríbeme por WhatsApp</a><a class="btn o" href="#proyectos">Ver proyectos</a></div>
   </div>
-  <img src="img/foto.jpg" alt="César Guevara, creador de Eliu Ads">
+  <div class="foto-box rv d2">
+    <div class="anillo"></div>
+    <img src="img/foto.jpg" alt="César Guevara, creador de Eliu Ads">
+    <div class="flot f1"><span class="ic"><svg><use href="#chat"/></svg></span><span><b>6,128</b><small>conversaciones</small></span></div>
+    <div class="flot f2"><span class="ic"><svg><use href="#coin"/></svg></span><span><b>S/0.92</b><small>por conversación</small></span></div>
+  </div>
 </div></header>
 
-<section><div class="wrap">
-  <div class="kicker">Resultados reales · ShopEliu</div>
-  <h2>Números de mis propias campañas</h2>
-  <div class="stats">
-    <div class="card"><div class="num">24</div><div class="lbl">campañas de Meta Ads</div></div>
-    <div class="card"><div class="num">6,128</div><div class="lbl">conversaciones por WhatsApp</div></div>
-    <div class="card"><div class="num">S/0.92</div><div class="lbl">costo promedio por conversación</div></div>
-    <div class="card"><div class="num">262,772</div><div class="lbl">cuentas alcanzadas</div></div>
+<div class="marq" aria-label="Herramientas que uso"><div class="marq-in">
+  <span>Meta Ads Manager</span><span>Higgsfield</span><span>ChatGPT</span><span>Claude</span><span>Remotion</span><span>CapCut</span><span>Shopify</span><span>WhatsApp Business</span><span>Canva</span>
+  <span>Meta Ads Manager</span><span>Higgsfield</span><span>ChatGPT</span><span>Claude</span><span>Remotion</span><span>CapCut</span><span>Shopify</span><span>WhatsApp Business</span><span>Canva</span>
+</div></div>
+
+<section id="resultados"><div class="wrap">
+  <div class="kicker rv">Resultados reales · ShopEliu</div>
+  <h2 class="rv">Números de mis propias campañas</h2>
+  <p class="sub rv">Datos tal cual salen de mi Administrador de anuncios. Sin redondear para arriba.</p>
+  <div class="bento">
+    <div class="card b-big rv">
+      <div>
+        <div class="ic-n"><svg><use href="#chat"/></svg></div>
+        <div class="burbujas"><div class="bur">Hola, vi tu anuncio 👋</div><div class="bur">¿Tienes disponible?</div><div class="bur yo">¡Hola! Sí, te cuento…</div></div>
+      </div>
+      <div><div class="num" data-to="6128">6,128</div><div class="lbl" style="font-size:16px">conversaciones por WhatsApp generadas con mis anuncios</div></div>
+    </div>
+    <div class="card rv d1"><div class="ic-n"><svg><use href="#megaf"/></svg></div><div class="num" data-to="24">24</div><div class="lbl">campañas de Meta Ads</div></div>
+    <div class="card rv d2"><div class="ic-n"><svg><use href="#users"/></svg></div><div class="num" data-to="262772">262,772</div><div class="lbl">cuentas alcanzadas</div></div>
+    <div class="card b-wide rv d1">
+      <div class="ic-n"><svg><use href="#target"/></svg></div>
+      <div style="font-weight:800;font-size:17px">Costo por conversación</div>
+      <div class="comp">
+        <div class="fila"><span>Mi mejor campaña</span><div class="barra"><i style="--w:52%"></i></div><b>S/0.48</b></div>
+        <div class="fila"><span>Mi promedio</span><div class="barra gris"><i style="--w:100%"></i></div><b>S/0.92</b></div>
+      </div>
+      <div class="lbl">La mejor, con 2,112 conversaciones, costó casi la mitad del promedio.</div>
+    </div>
   </div>
 </div></section>
 
 <section id="sobre"><div class="wrap">
-  <div class="kicker">Sobre mí</div>
-  <h2>Creatividad, tecnología y <span class="serif">visión comercial</span></h2>
-  <div class="g2">
-    <div class="card"><h4>Mi historia</h4><p>Al abrir ShopEliu tuve que aprender solo a vender por internet: conseguir productos, crear anuncios y conectar todo con las ventas. Hoy uso esa experiencia para ayudar a otros emprendedores a comunicar mejor lo que venden.</p></div>
-    <div class="card"><h4>Cómo trabajo</h4><p>Soy 70 % Creador y 30 % Sabio: propongo ideas distintas para presentar un producto, las pruebo con anuncios reales y decido con los resultados.</p></div>
+  <div class="kicker rv">Sobre mí</div>
+  <h2 class="rv">Creatividad, tecnología y <span class="serif">visión comercial</span></h2>
+  <p class="sub rv">Estudio Publicidad y Marketing de Medios Digitales en ISIL. Pero lo que sé de anuncios lo aprendí vendiendo.</p>
+  <div class="historia">
+    <div class="card paso rv"><div class="n">01 · EL RETO</div><h3>Aprender vendiendo</h3><p>Al abrir mi tienda ShopEliu tuve que aprender solo a conseguir productos, crear anuncios y conectar todo con las ventas.</p></div>
+    <div class="card paso rv d1"><div class="n">02 · EL PROPÓSITO</div><h3>Ayudar a vender</h3><p>Que emprendedores y negocios comuniquen mejor lo que venden y lleguen a las personas que necesitan sus productos.</p></div>
+    <div class="card paso rv d2"><div class="n">03 · HOY</div><h3>Datos que respaldan</h3><p>Miles de conversaciones generadas con mis campañas y una marca, Eliu Ads, donde enseño lo que me funciona.</p></div>
   </div>
-  <div class="g2" style="margin-top:22px">
-    <div class="card"><h4>Habilidades duras</h4><div class="chips" style="margin-top:12px"><span>Meta Ads Manager</span><span>Creativos con IA</span><span>Video con IA</span><span>Copywriting</span><span>Producción audiovisual</span><span>Shopify</span><span>WhatsApp Business</span><span>Análisis de resultados</span><span>CapCut</span><span>Canva · Figma</span></div><h4 style="margin-top:20px">Herramientas</h4><div class="chips" style="margin-top:12px"><span>Meta Ads Manager</span><span>Higgsfield</span><span>ChatGPT</span><span>Claude</span><span>Remotion</span><span>CapCut</span><span>Shopify</span></div></div>
-    <div class="card"><h4>Habilidades blandas</h4><div class="chips f" style="margin-top:12px"><span>Creatividad</span><span>Comunicación</span><span>Orientación a resultados</span><span>Negociación</span><span>Atención al cliente</span><span>Aprendizaje continuo</span></div></div>
+  <div class="duo">
+    <div class="card rv">
+      <h4>Cómo pienso</h4><p class="s">El Creador propone ideas distintas para presentar un producto; el Sabio las prueba y decide con datos.</p>
+      <div class="arq"><span>Creador</span><span>70%</span></div><div class="barra"><i style="--w:70%"></i></div>
+      <div class="arq"><span>Sabio</span><span>30%</span></div><div class="barra"><i style="--w:30%"></i></div>
+    </div>
+    <div class="card rv d1">
+      <h4>Habilidades</h4>
+      <div class="chips v"><span>Meta Ads</span><span>Creativos con IA</span><span>Video con IA</span><span>Copywriting</span><span>Producción audiovisual</span><span>Análisis de resultados</span><span>Shopify</span></div>
+      <div class="chips"><span>Creatividad</span><span>Comunicación</span><span>Orientación a resultados</span><span>Negociación</span><span>Aprendizaje continuo</span></div>
+    </div>
   </div>
 </div></section>
 
 <section id="proyectos"><div class="wrap">
-  <div class="kicker">Proyectos</div>
-  <h2>Meta Ads + <span class="serif">contenido con IA</span></h2>
+  <div class="kicker rv">Proyectos</div>
+  <h2 class="rv">Meta Ads + <span class="serif">contenido con IA</span></h2>
+
   <div class="proj">
-    <div><span class="ptag">01 · META ADS</span><h3>ShopEliu</h3><p>Mi tienda online. Cada producto tiene su campaña con 4 anuncios; me quedo con el ganador. Los anuncios llevan directo a WhatsApp, donde cierro la venta.</p>
-      <div class="mini"><div><div class="num">S/0.48</div><div class="lbl">mejor costo por conversación<br>(2,112 conversaciones)</div></div><div><div class="num">S/5,616</div><div class="lbl">invertidos en anuncios</div></div></div></div>
-    <div class="pimg" style="display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 40%,rgba(16,185,129,.25),#141414 70%)"><div style="text-align:center"><div class="num" style="font-size:80px">6,128</div><div class="lbl" style="font-size:18px">conversaciones generadas</div></div></div>
+    <div class="rv">
+      <div class="pnum">01</div>
+      <span class="ptag">META ADS</span>
+      <h3>ShopEliu</h3>
+      <p>Mi tienda online. Cada producto tiene su campaña con 4 anuncios y me quedo con el ganador. Los anuncios llevan directo a WhatsApp, donde cierro la venta.</p>
+      <div class="mini"><div class="card"><div class="num" style="color:var(--v2)">S/0.48</div><div class="lbl">mejor costo por conversación</div></div><div class="card"><div class="num" data-to="2112">2,112</div><div class="lbl">conversaciones en esa campaña</div></div></div>
+    </div>
+    <div class="panel rv d2" aria-label="Resumen de resultados en el Administrador de anuncios">
+      <div class="panel-top"><span>Administrador de anuncios · Resumen</span><i>Meta Ads</i></div>
+      <div class="met">
+        <div><small>Campañas</small><b>24</b></div>
+        <div class="hl"><small>Conversaciones iniciadas</small><b>6,128</b></div>
+        <div><small>Costo por conversación</small><b>S/0.92</b></div>
+        <div><small>Cuentas alcanzadas</small><b>262,772</b></div>
+        <div style="grid-column:span 2"><small>Importe gastado</small><b>S/5,616.44</b></div>
+      </div>
+      <div class="panel-pie">Datos reales de mis campañas · periodo máximo</div>
+    </div>
   </div>
+
   <div class="proj">
-    <div><span class="ptag">02 · CONTENIDO CON IA</span><h3>Eliu Ads</h3><p>Mi marca personal: enseño Meta Ads e IA con lenguaje simple y datos reales. Todo el contenido lo produzco con inteligencia artificial.</p>
+    <div class="rv">
+      <div class="pnum">02</div>
+      <span class="ptag">CONTENIDO CON IA</span>
+      <h3>Eliu Ads</h3>
+      <p>Mi marca personal: enseño Meta Ads e IA con lenguaje simple y datos reales. Todo el contenido lo produzco con inteligencia artificial.</p>
       <ul class="lis"><li><b>Reels con IA</b> y videos animados hechos con código</li><li><b>Videos cinematográficos con IA</b> en Higgsfield</li><li><b>Creativos para anuncios</b> con ChatGPT y Claude</li></ul>
-      <div class="chips" style="margin-top:18px"><span>Higgsfield</span><span>ChatGPT</span><span>Claude</span><span>Remotion</span><span>CapCut</span></div></div>
-    <a class="phone" href="https://www.instagram.com/eliuads/" target="_blank" rel="noopener"><img src="img/ig_eliuads_hoy.png" alt="Perfil de Instagram @eliuads"></a>
+      <div class="chips v"><span>Higgsfield</span><span>ChatGPT</span><span>Claude</span><span>Remotion</span><span>CapCut</span></div>
+    </div>
+    <div class="phone-wrap rv d2"><a class="phone" href="https://www.instagram.com/eliuads/" target="_blank" rel="noopener" title="Ver @eliuads en Instagram"><img src="img/ig_eliuads_hoy.png" alt="Perfil de Instagram @eliuads"></a></div>
   </div>
+
   <div class="proj">
-    <div><span class="ptag">03 · CONTENIDO PARA MARCAS</span><h3>Lokito&#39;s Burger</h3><p>Contenido para redes de una marca de comida: ideas, guiones y edición de reels. Un reel llegó a <b style="color:#fff">246 mil reproducciones</b>.</p></div>
-    <div class="phone"><img src="img/lk_aprobaste.jpg" alt="Reel de Lokito&#39;s Burger"></div>
+    <div class="rv">
+      <div class="pnum">03</div>
+      <span class="ptag">CONTENIDO PARA MARCAS</span>
+      <h3>Lokito's Burger</h3>
+      <p>Contenido para redes de una marca de comida: ideas, guiones y edición de reels. Aquí aprendí qué hace que la gente comparta un video.</p>
+      <div class="mini"><div class="card"><div class="num" style="color:var(--v2)">246 mil</div><div class="lbl">reproducciones de un reel</div></div></div>
+    </div>
+    <div class="phone-wrap rv d2"><div class="phone"><img src="img/lk_aprobaste.jpg" alt="Reel de Lokito's Burger"></div></div>
   </div>
 </div></section>
 
 <section id="servicios"><div class="wrap">
-  <div class="kicker">Servicios</div>
-  <h2>En qué te puedo ayudar</h2>
-  <div class="g2">
-    <div class="card"><h4>Campañas de Meta Ads</h4><p>Anuncios en Facebook e Instagram que llevan clientes a tu WhatsApp, con reportes simples de resultados.</p></div>
-    <div class="card"><h4>Creativos y reels con IA</h4><p>Imágenes, videos y textos para tus anuncios, con varios ángulos para encontrar el que más vende.</p></div>
-    <div class="card"><h4>Videos cinematográficos con IA</h4><p>Videos con look de comercial hechos en Higgsfield, sin necesidad de una gran producción.</p></div>
-    <div class="card"><h4>Tiendas y páginas web</h4><p>Tu catálogo o tienda online lista para recibir el tráfico de tus anuncios.</p></div>
+  <div class="kicker rv">Servicios</div>
+  <h2 class="rv">En qué te puedo ayudar</h2>
+  <p class="sub rv">De la idea del anuncio al mensaje en tu WhatsApp.</p>
+  <div class="serv">
+    <div class="card rv"><div class="ic-n"><svg><use href="#target"/></svg></div><h4>Campañas de Meta Ads</h4><p class="s">Anuncios en Facebook e Instagram que llevan clientes a tu WhatsApp, con reportes simples.</p></div>
+    <div class="card rv d1"><div class="ic-n"><svg><use href="#spark"/></svg></div><h4>Creativos y reels con IA</h4><p class="s">Imágenes, videos y textos con varios ángulos para encontrar el que más vende.</p></div>
+    <div class="card rv d2"><div class="ic-n"><svg><use href="#film"/></svg></div><h4>Videos cinematográficos</h4><p class="s">Videos con look de comercial hechos con IA en Higgsfield, sin una gran producción.</p></div>
+    <div class="card rv d3"><div class="ic-n"><svg><use href="#web"/></svg></div><h4>Tiendas y páginas web</h4><p class="s">Tu catálogo o tienda online lista para recibir a la gente de tus anuncios.</p></div>
   </div>
 </div></section>
 
-<footer id="contacto"><div class="wrap">
-  <div class="kicker">Contacto</div>
-  <h2>¿Conversamos sobre tu <span class="serif">próxima campaña</span>?</h2>
-  <div class="redes">
-    <a class="red" href="https://wa.me/51962904444" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3.5 20.5l1.3-4.2A8.6 8.6 0 1 1 8 19.3z" stroke-linejoin="round"/><path d="M9 7.6c.3-.5.8-.5 1-.1l.8 1.7c.1.3 0 .6-.2.8l-.5.5c.5 1 1.4 1.9 2.4 2.4l.5-.5c.2-.2.5-.3.8-.2l1.7.8c.4.2.4.7-.1 1-1 .9-2.4 1-3.6.3-1.6-.9-2.9-2.2-3.8-3.8-.7-1.2-.6-2.6.3-3.6z" fill="currentColor" stroke="none"/></svg>+51 962 904 444</a>
-    <a class="red" href="https://www.instagram.com/eliuads/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.6" cy="6.4" r="1.1" fill="currentColor" stroke="none"/></svg>@eliuads</a>
-    <a class="red" href="https://www.linkedin.com/in/cesar-guevara-94b36a400/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="3.5" fill="currentColor"/><g fill="#141414"><rect x="6" y="10" width="2.6" height="8"/><circle cx="7.3" cy="6.9" r="1.6"/><path d="M10.7 10h2.5v1.1c.4-.7 1.4-1.3 2.7-1.3 2.4 0 2.9 1.5 2.9 3.5V18h-2.6v-4.1c0-1-.1-2.1-1.4-2.1-1.4 0-1.6 1-1.6 2V18h-2.5z"/></g></svg>César Guevara</a>
-    <a class="red" href="mailto:cesarguevara2701@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 6l9 7 9-7"/></svg>cesarguevara2701@gmail.com</a>
+<section id="contacto" style="padding-top:20px"><div class="wrap">
+  <div class="cta rv">
+    <div class="kicker">Contacto</div>
+    <h2>¿Conversamos sobre tu <span class="serif">próxima campaña</span>?</h2>
+    <p class="sub" style="margin:0 auto">Escríbeme y te respondo directo.</p>
+    <div class="acc" style="justify-content:center"><a class="btn" href="https://wa.me/51962904444" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Escríbeme por WhatsApp</a></div>
+    <div class="redes">
+      <a class="red" href="https://wa.me/51962904444" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>+51 962 904 444</a>
+      <a class="red" href="https://www.instagram.com/eliuads/" target="_blank" rel="noopener"><svg><use href="#ig"/></svg>@eliuads</a>
+      <a class="red" href="https://www.linkedin.com/in/cesar-guevara-94b36a400/" target="_blank" rel="noopener"><svg><use href="#li"/></svg>César Guevara</a>
+      <a class="red" href="mailto:cesarguevara2701@gmail.com"><svg><use href="#mail"/></svg>cesarguevara2701@gmail.com</a>
+    </div>
   </div>
-  <p style="margin-top:60px" class="logo">ELIU <span>ADS</span></p>
-  <p style="letter-spacing:4px;font-size:13px;color:var(--v);font-weight:700;margin-top:6px">APRENDE. PRUEBA. VENDE.</p>
-</div></footer>
+</div></section>
+
+<footer><div class="logo">ELIU <span>ADS</span></div><div class="lema">APRENDE. PRUEBA. VENDE.</div><p style="margin-top:14px">© 2026 César Guevara · Lima, Perú</p></footer>
+
+<a class="wa-f" href="https://wa.me/51962904444" target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script>
+(function(){
+  var fmt=function(n){return n.toLocaleString('en-US')};
+  function contar(el){
+    var to=+el.dataset.to,t0=null,d=1600;
+    function paso(t){if(!t0)t0=t;var p=Math.min((t-t0)/d,1),e=1-Math.pow(1-p,3);el.textContent=fmt(Math.round(to*e));if(p<1)requestAnimationFrame(paso)}
+    requestAnimationFrame(paso);
+  }
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){
+    if(!e.isIntersecting)return;var el=e.target;el.classList.add('vis');
+    el.querySelectorAll('[data-to]').forEach(function(n){if(!reduce)contar(n)});
+    el.querySelectorAll('.barra i').forEach(function(b){b.style.width=getComputedStyle(b).getPropertyValue('--w')});
+    io.unobserve(el);
+  })},{threshold:.18});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+  document.querySelectorAll('.card').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')})});
+})();
+</script>
 </body>
 </html>
